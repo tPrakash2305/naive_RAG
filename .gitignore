@@ -11,3 +11,4 @@ reports/
 
 # Docs excluded per current repo preference
 *.md
+!README.md
