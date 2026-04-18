@@ -1,0 +1,13 @@
+# Python cache and virtual environment
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated evaluation/report artifacts
+plots/
+reports/
+*.csv
+*.json
+
+# Docs excluded per current repo preference
+*.md
